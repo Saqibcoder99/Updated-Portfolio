@@ -1,4 +1,3 @@
-// EDIT YOUR INFORMATION HERE. Every component reads from this file.
 
 export const profile = {
   name: 'Saqib Javaid',
@@ -45,64 +44,70 @@ export const skills = [
   { name: 'GitHub', icon: 'Github', text: 'Version control and sharing my code.' }
 ]
 
-// Placeholder projects. Replace every field with your real project.
-// image: '' shows a placeholder. liveUrl: '' disables the Live Demo button.
 export const projects = [
   {
     title: 'Facebook Clone',
     description: 'A responsive social media platform built with React and Firebase, featuring user authentication, personalized dashboards and interactive post creation.',
     image: '/fb.webp',
-    tech: ['React.js', 'CSS3','Firebase','JavaScript'],
+    tech: ['React.js', 'CSS3', 'Firebase', 'JavaScript'],
     liveUrl: 'https://facebook-six-wine.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
+    githubUrl: 'https://github.com/Saqibcoder99/Facebook'
   },
   {
     title: 'React Image Gallery',
     description: 'A responsive image gallery built with React, featuring an interactive image browsing experience and a clean, user-friendly interface.',
     image: '/gallery.webp',
-    tech: ['JavaScript', 'React.js','CSS3','HTML5'],
+    tech: ['JavaScript', 'React.js', 'Tailwind CSS', 'REST API'],
     liveUrl: 'https://react-image-gallery-steel.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
+    githubUrl: 'https://github.com/Saqibcoder99/React-Project/tree/main/React%20Image%20Gallery'
   },
   {
     title: 'Car Rental Website',
     description: 'A modern, responsive car rental platform built with React, featuring car listings, location selection, search functionality and an interactive booking experience.',
     image: '/car.webp',
-    tech: ['React.js', 'CSS3','JavaScript'],
+    tech: ['React.js', 'CSS3', 'JavaScript'],
     liveUrl: 'https://react-project-4z1x.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
+    githubUrl: 'https://github.com/Saqibcoder99/React-Project/tree/main/Car%20Rental%20using%20react'
   },
   {
     title: 'Advice App',
     description: 'A simple advice application built with React, designed to display random advice through a clean and interactive user interface.',
     image: '/advice.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript','React.js'],
+    tech: [ 'Tailwind CSS', 'JavaScript', 'React.js'],
     liveUrl: 'https://react-advice-app-dun.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
-  },
-  {
-    title: 'Restaurant Food Menu',
-    description: 'A responsive food menu built with HTML, CSS and JavaScript, featuring recipe search, category filtering and dynamic data from the DummyJSON API.',
-    image: '/food.webp',
-    tech: ['React.js', 'CSS3','JavaScript'],
-    liveUrl: 'https://facebook-six-wine.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
+    githubUrl: 'https://github.com/Saqibcoder99/React-Project/tree/main/Advice%20App'
   },
   {
     title: 'Task Management',
     description: 'A responsive task management application that allows users to add, edit, delete, and organize daily tasks through a clean and user-friendly interface.',
     image: '/todo.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript','React.js'],
+    tech: [ 'CSS3', 'JavaScript', 'React.js'],
     liveUrl: 'https://react-todo-list-six-ivory.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
+    githubUrl: 'https://github.com/Saqibcoder99/React-Project/tree/main/Todo%20Project'
+  },
+  {
+    title: 'Restaurant Food Menu',
+    description: 'A responsive food menu built with HTML, CSS and JavaScript, featuring recipe search, category filtering and dynamic data from the DummyJSON API.',
+    image: '/food.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript','REST API'],
+    liveUrl: 'https://facebook-six-wine.vercel.app/',
+    githubUrl: 'https://github.com/Saqibcoder99/Food-Menu'
+  },
+  {
+    title: 'E-commerce Products',
+    description: 'A modern e-commerce web application featuring product browsing, interactive shopping functionality, and a clean, user-friendly interface.',
+    image: '/store.png',
+    tech: ['HTML5', 'CSS3', 'JavaScript','REST API'],
+    liveUrl: 'https://e-commerce-store-opal-one.vercel.app/',
+    githubUrl: 'https://github.com/Saqibcoder99/E-commerce-Store'
   },
   {
     title: 'Interactive Quiz App',
     description: 'An interactive online quiz system with multiple-choice questions, automatic score calculation, and a clean, responsive interface.',
     image: '/quiz.webp',
-    tech: ['JavaScript','CSS3','HTML5'],
+    tech: ['JavaScript', 'CSS3', 'HTML5'],
     liveUrl: 'https://quiz-app-eta-green-68.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
+    githubUrl: 'https://github.com/Saqibcoder99/Quiz-App'
   },
   {
     title: 'Calculator',
@@ -110,7 +115,15 @@ export const projects = [
     image: '/cal.webp',
     tech: ['HTML5', 'CSS3', 'JavaScript'],
     liveUrl: 'https://calculator-mu-neon.vercel.app/',
-    githubUrl: 'https://github.com/Saqibcoder99'
+    githubUrl: 'https://github.com/Saqibcoder99/Calculator'
+  },
+  {
+    title: 'Student ID Card Generator',
+    description: 'An interactive Student Card Generator that allows users to create customized student ID cards by entering their personal and academic details. ',
+    image: '/card.png',
+    tech: ['HTML5', 'CSS3', 'JavaScript'],
+    liveUrl: 'https://smit-studend-card-generator.vercel.app/',
+    githubUrl: 'https://github.com/Saqibcoder99/SMIT-studend-card-generator'
   },
   {
     title: 'QR Code Generator',
@@ -120,5 +133,5 @@ export const projects = [
     liveUrl: 'https://qr-code-generator-one-kohl.vercel.app/',
     githubUrl: 'https://github.com/Saqibcoder99'
   }
-  
+
 ]
