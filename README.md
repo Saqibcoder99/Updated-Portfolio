@@ -18,6 +18,7 @@ Photos and screenshots live in `public/` as `.webp` (about 200 KB in total).
 To add a project screenshot: crop it to roughly 16:10, save it as `.webp` (e.g. with squoosh.app, width about 960px), put it in `public/`, then set `image: '/name.webp'` in `siteData.js`.
 Your profile photo is `public/profile.webp` (4:5 ratio, about 640x800).
 
+
 ## Contact form (EmailJS)
 1. Create a free account at emailjs.com, add an Email Service and a Template.
 2. Template variables: `{{from_name}}`, `{{reply_to}}`, `{{subject}}`, `{{message}}`.
